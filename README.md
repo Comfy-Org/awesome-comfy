@@ -148,6 +148,7 @@ Plugins that put ComfyUI inside the tools you already use, and apps built on top
 - [Velorn](https://velorn.ai) - An open-source desktop video workstation that runs any ComfyUI Workflow on a timeline, locally or in the cloud. ([source](https://github.com/VelornLabs/velorn))
 - [ComfyLink](https://comfylink.app) - An iOS and Android remote for your own ComfyUI machine, paired through a Custom Node you install in ComfyUI. ([the Custom Node](https://github.com/huijiutian/ComfyUI-ComfyLink))
 - [ComfyUI Metadata Viewer](https://huggingface.co/spaces/QES/ComfyUI_Metadata_Viewer) - Drop a ComfyUI output file in the browser and read back the models, parameters and prompt embedded in it.
+- [ComfyGallery](https://github.com/Maxed-Out-99/ComfyGallery) - A gallery for browsing ComfyUI images and videos that runs standalone or inside ComfyUI.
 
 #### From Comfy
 
