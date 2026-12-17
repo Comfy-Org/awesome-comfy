@@ -148,6 +148,7 @@ Plugins that put ComfyUI inside the tools you already use, and apps built on top
 - [Velorn](https://velorn.ai) - An open-source desktop video workstation that runs any ComfyUI Workflow on a timeline, locally or in the cloud. ([source](https://github.com/VelornLabs/velorn))
 - [ComfyLink](https://comfylink.app) - An iOS and Android remote for your own ComfyUI machine, paired through a Custom Node you install in ComfyUI. ([the Custom Node](https://github.com/huijiutian/ComfyUI-ComfyLink))
 - [ComfyUI Metadata Viewer](https://huggingface.co/spaces/QES/ComfyUI_Metadata_Viewer) - Drop a ComfyUI output file in the browser and read back the models, parameters and prompt embedded in it.
+- [Jopa](https://github.com/Vovala14/Jopa) - A no-build image and video studio template that maps exported API workflows to forms and runs them on your own ComfyUI server.
 
 #### From Comfy
 
