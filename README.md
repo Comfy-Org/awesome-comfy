@@ -147,6 +147,7 @@ Plugins that put ComfyUI inside the tools you already use, and apps built on top
 - [ComfyTV](https://github.com/jtydhr88/ComfyTV) - Turns ComfyUI into a canvas app where each stage is its own Node, across image, video, audio and 3D.
 - [Velorn](https://velorn.ai) - An open-source desktop video workstation that runs any ComfyUI Workflow on a timeline, locally or in the cloud. ([source](https://github.com/VelornLabs/velorn))
 - [ComfyLink](https://comfylink.app) - An iOS and Android remote for your own ComfyUI machine, paired through a Custom Node you install in ComfyUI. ([the Custom Node](https://github.com/huijiutian/ComfyUI-ComfyLink))
+- [ComfyUI For Dummies](https://github.com/Archmonger/comfyui-for-dummies) - A ChatGPT-style chat page served from your own ComfyUI that lets an LLM you connect build, edit and run Workflows for you. Needs an LLM endpoint (OpenAI or Anthropic compatible).
 - [ComfyUI Metadata Viewer](https://huggingface.co/spaces/QES/ComfyUI_Metadata_Viewer) - Drop a ComfyUI output file in the browser and read back the models, parameters and prompt embedded in it.
 
 #### From Comfy
