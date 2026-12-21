@@ -200,6 +200,10 @@ Graphs you can open and run, and the format they're saved in.
 - [Workflow JSON spec](https://docs.comfy.org/specs/workflow_json) - The on-disk format, for reading or writing Workflows programmatically.
 - [API Workflow format](https://docs.comfy.org/development/api-development/workflow-api-format) - The flattened form you POST to a server.
 
+#### From the community
+
+- [Detect AI images](https://github.com/wiltodelta/ComfyUI-remove-ai-watermarks/blob/main/example_workflows/Detect%20AI%20images.json) - Uses the remove-ai-watermarks nodes to estimate whether an image is AI-generated and show the likely generator in a JSON report.
+
 ### Hosting
 
 Run ComfyUI on someone else's GPU, by renting one or deploying an image.
