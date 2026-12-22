@@ -318,3 +318,4 @@ Where to read, watch and ask once you're past the first run.
 #### From the community
 
 - [Nerdy Rodent](https://www.youtube.com/@NerdyRodent) - Regular walkthroughs of model releases and Workflows.
+- [FramesField GPU & VRAM Fit Checker](https://framesfield.com/tools/vram-calculator) - Free browser calculator matching 8GB-48GB NVIDIA GPUs and open-weight commercial licenses to runnable FP8 and GGUF ComfyUI video and image checkpoints.
